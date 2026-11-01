@@ -21,7 +21,7 @@ length exceeds the source by delay plus padding: no frame is lost. Waveform SNR 
 expected order of magnitude for a perceptual codec at this rate; the comparison with a
 second implementation is the reference, not the absolute figure.
 
-In the player itself (`<audio is="universal-audio_1" using="solver_1"
+In the player itself (`<audio is="universal-audio_1" using="mm_solver_1.0.1"
 with="rfpcm_1;libfaac_1;isobmff_1" out="mp4">`, whole 96 s file, Chrome headless):
 
 | | value |
